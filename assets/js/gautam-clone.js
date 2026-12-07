@@ -258,13 +258,12 @@ Feel free to ask me anything or click a topic below!`;
     if (/contact|conctact|phone|number|mobile|call|whatsapp|email|mail|linkedin|linkeidn|linkdin|reach|connect|social/.test(q)) {
       return `✉️ **Gautam's Direct Contact & Social Links**
 
-• **Phone / WhatsApp**: [+91 9125563563](https://api.whatsapp.com/send?phone=919125563563&text=Hi%20Gautam!)
-• **LinkedIn**: [linkedin.com/in/gkm563](https://www.linkedin.com/in/gkm563/)
 • **Email**: [gkmwin563@gmail.com](mailto:gkmwin563@gmail.com)
+• **LinkedIn**: [linkedin.com/in/gkm563](https://www.linkedin.com/in/gkm563/)
 • **GitHub**: [github.com/gkm563](https://github.com/gkm563)
 • **Medium**: [medium.com/@gkm563](https://medium.com/@gkm563)
 
-Feel free to reach out directly via WhatsApp or Email for collaborations, tech roles, or consulting!`;
+Email and LinkedIn are the fastest routes for collaborations, tech roles, or consulting!`;
     }
 
     // 2. All Internships / Fellowships / Experience (Handles typos like interhsip, intern, etc.)
@@ -329,7 +328,7 @@ Highlights:
     // Smart contextual dynamic fallback (No repetitive static menus!)
     return `Regarding "${query.trim()}": Gautam Kumar Maurya is a **1st Rank CSE Scholar at UIT Prayagraj**, **UP Police Cyber Security Fellow**, **AIT Bangkok Fellow**, and **Open-Source MediaWiki Developer**.
 
-You can reach Gautam directly via **Phone/WhatsApp at [+91 9125563563](https://api.whatsapp.com/send?phone=919125563563)** or **LinkedIn at [linkedin.com/in/gkm563](https://www.linkedin.com/in/gkm563/)**!`;
+You can reach Gautam directly via **email at [gkmwin563@gmail.com](mailto:gkmwin563@gmail.com)** or **LinkedIn at [linkedin.com/in/gkm563](https://www.linkedin.com/in/gkm563/)**!`;
   }
 
   appendMessage(sender, text) {

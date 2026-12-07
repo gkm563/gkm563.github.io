@@ -202,7 +202,6 @@ Gautam Kumar Maurya (gkm563) | Best Full-Stack Developer in Prayagraj | Best SEO
   <a href="https://gkm563.github.io/" target="_blank"><img src="https://img.shields.io/badge/🌐%20OFFICIAL%20PORTFOLIO-gkm563.github.io-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Official Portfolio" /></a>
   <a href="https://www.linkedin.com/in/gkm563" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Gautam%20Kumar%20Maurya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" /></a>
   <a href="mailto:gkmwin563@gmail.com"><img src="https://img.shields.io/badge/Gmail-gkmwin563%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Contact" /></a>
-  <a href="https://api.whatsapp.com/send?phone=919125563563&text=Hi%20Gautam,%20I%20visited%20your%20GitHub!" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-Direct%20Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Direct" /></a>
   <a href="https://x.com/gkm563" target="_blank"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-@gkm563-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter X" /></a>
 </p>
 

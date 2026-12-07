@@ -36,7 +36,6 @@ const GAUTAM_KNOWLEDGE = {
     ],
     contact: {
       email: "gkmwin563@gmail.com",
-      phone: "+91 9125563563",
       github: "https://github.com/gkm563",
       linkedin: "https://www.linkedin.com/in/gkm563/",
       linkedinContact: "https://www.linkedin.com/in/gkm563/overlay/contact-info/",

@@ -245,7 +245,6 @@ export const InteractiveDevHub: React.FC = () => {
           <div className="text-xs font-mono space-y-1 text-slate-300">
             <p className="text-blue-400 font-bold">Direct Communication Channels:</p>
             <p>📧 Email: <a href="mailto:gkmwin563@gmail.com" className="text-sky-400 underline">gkmwin563@gmail.com</a></p>
-            <p>📱 WhatsApp / Call: <span className="text-white">+91-9125563563</span></p>
             <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/gkm563" target="_blank" rel="noopener noreferrer" className="text-sky-400 underline">linkedin.com/in/gkm563</a></p>
             <p>🐙 GitHub: <a href="https://github.com/gkm563" target="_blank" rel="noopener noreferrer" className="text-sky-400 underline">github.com/gkm563</a></p>
           </div>
