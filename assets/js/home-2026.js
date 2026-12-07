@@ -51,7 +51,7 @@
   var rail = $('#chapterRail');
   var navLinks = $$('.nav-link');
   var railLinks = $$('.rail a');
-  var watched = ['about', 'work', 'opensource', 'journey', 'skills', 'leadership', 'recognition', 'events', 'dossiers', 'contact'];
+  var watched = ['what', 'work', 'opensource', 'experience', 'recognition', 'tools', 'contact'];
   var ticking = false;
 
   function onScroll() {
