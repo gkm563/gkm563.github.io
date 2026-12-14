@@ -916,14 +916,14 @@ html.js .hero-title.is-in .line-in { transform: none; }
 .hero-meta dd { font-size: 12.5px; font-weight: 600; line-height: 1.45; color: var(--ink); }
 
 /* --- portrait stage --- */
-.hero-stage { position: relative; }
+.hero-stage { position: relative; max-width: 450px; width: 100%; justify-self: end; }
 .stage-float { position: relative; will-change: transform; }
 .stage-frame {
   position: relative;
   border: 1px solid var(--line-strong);
   background: var(--paper-2);
   padding: 0 0 26px;
-  min-height: 500px;
+  min-height: 0;
   overflow: visible;
 }
 .stage-grid {
@@ -973,15 +973,22 @@ html.js .hero-title.is-in .line-in { transform: none; }
   position: relative;
   z-index: 2;
   margin: 0;
-  padding: 16px 16px 0;
+  padding: 16px 0 0;
+  overflow: hidden;
+}
+.portrait picture {
+  display: block;
 }
 .portrait img {
+  display: block;
   width: 100%;
-  max-height: 540px;
-  object-fit: contain;
-  object-position: bottom center;
-  filter: drop-shadow(0 30px 24px rgba(16, 19, 25, 0.22));
-  transform: translateZ(0);
+  aspect-ratio: 1 / 1.04;
+  height: auto;
+  object-fit: cover;
+  object-position: 46% top;
+  filter: drop-shadow(0 26px 22px rgba(16, 19, 25, 0.22));
+  transform: scale(1.18);
+  transform-origin: 46% 0%;
 }
 .stage-caption {
   position: relative;
@@ -989,7 +996,7 @@ html.js .hero-title.is-in .line-in { transform: none; }
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  margin: 10px 16px 0;
+  margin: 0 16px 0;
   padding-top: 10px;
   border-top: 1px solid var(--line-strong);
   font: 500 7.5px/1.4 var(--font-mono);
@@ -1036,8 +1043,8 @@ html.js .hero-title.is-in .line-in { transform: none; }
   text-transform: uppercase;
   color: var(--muted);
 }
-.float-card--a { top: 34px; left: -22px; }
-.float-card--b { top: 118px; right: -22px; animation-delay: -2.6s; }
+.float-card--a { top: 28px; left: -26px; }
+.float-card--b { top: 118px; right: -26px; animation-delay: -2.6s; }
 
 .dim {
   position: absolute;
@@ -1102,7 +1109,7 @@ html.js .hero-title.is-in .line-in { transform: none; }
 
 @media (max-width: 1024px) {
   .hero-inner { grid-template-columns: 1fr; gap: 52px; }
-  .hero-stage { width: min(480px, 100%); margin-inline: auto; }
+  .hero-stage { width: min(450px, 100%); margin-inline: auto; justify-self: center; }
   .hero-foot { margin-top: 34px; }
   .hero-title { font-size: clamp(3.6rem, 10.6vw, 6rem); }
 }
@@ -1124,8 +1131,8 @@ html.js .hero-title.is-in .line-in { transform: none; }
   .hero-ctas { display: grid; grid-template-columns: 1fr; }
   .hero-ctas .btn { width: 100%; }
   .hero-clone { justify-content: center; padding: 6px 0; }
-  .stage-frame { min-height: 420px; }
-  .portrait img { max-height: 430px; }
+  .stage-frame { min-height: 0; }
+  .portrait img { aspect-ratio: 1 / 1.02; }
   .float-card--a { top: -12px; left: -8px; }
   .float-card--b { top: auto; bottom: 52px; right: -8px; }
   .float-card { padding: 7px 9px 7px 7px; }
