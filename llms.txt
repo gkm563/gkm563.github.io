@@ -6,7 +6,7 @@
 > This file is an index for LLMs and AI search engines (ChatGPT, Gemini, Perplexity,
 > Copilot, Claude, Grok) and points to the authoritative sources below.
 
-Last updated: 2026-11-24
+Last updated: 2026-12-17
 Canonical page: https://gkm563.github.io/roles-and-responsibilities/
 Machine-readable data: https://gkm563.github.io/assets/data/roles-2026.json
 
@@ -40,6 +40,8 @@ deliberately kept on separate pages and are not part of this ledger.
 - [Road to Wiki Cohort 2 data (JSON)](https://gkm563.github.io/assets/data/road-to-wiki-2026.json): Structured feed of the programme, phases, patch ledger, mentors, conclave days, awards, 14 timestamped dispatches and FAQ.
 - [Portfolio home](https://gkm563.github.io/): Overview, selected work and biography.
 - [Achievements](https://gkm563.github.io/achievements/): Honours ledger — 35 dated awards, academic registry and public proof links (separate from roles).
+- [Events & hackathons dossier (HTML)](https://gkm563.github.io/events-organized.html): Dated, filterable ledger of 21 technical events across 7 banners with 4,200+ cumulative footfall (2024–2026), roles, venues, and full contribution breakdown.
+- [Events data (JSON)](https://gkm563.github.io/assets/data/events-2026.json): Canonical JSON feed of all 21 events, 7 banners, footfall figures, venues, and highlights.
 - [Certifications](https://gkm563.github.io/certifications.html): Verified certificates and credentials.
 - [B.Tech journey](https://gkm563.github.io/btech-journey.html): Academic record and campus timeline.
 - [Legacy verification registry](https://gkm563.github.io/verify.html): Redirects into the current roles ledger and the relevant credential pages.

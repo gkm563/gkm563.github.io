@@ -132,13 +132,18 @@
   <!-- ===== 10. Technical Events & Mega Hackathons Organised ===== -->
   <url>
     <loc>https://gkm563.github.io/events-organized.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.94</priority>
     <image:image>
+      <image:loc>https://gkm563.github.io/assets/images/og/og-events-1200x630.jpg</image:loc>
+      <image:title>Events Organised &amp; Hackathons Led — 21 Events, 7 Banners | Gautam Kumar Maurya</image:title>
+      <image:caption>Dated ledger of 21 technical events, hackathons and summits across 7 banners with 4,200+ cumulative footfall (2024–2026).</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://gkm563.github.io/assets/images/gallery/gautam-kumar-maurya-gsa.jpg</image:loc>
-      <image:title>Technical Events &amp; Campus Contests Directed by Gautam Kumar Maurya</image:title>
-      <image:caption>Presidential event directorship of Code Gyan 4.0, Code Clue, Code Aarambh 9.0, and Gemini Builders summits at UIT Prayagraj.</image:caption>
+      <image:title>Technical Events &amp; Summits Led by Gautam Kumar Maurya</image:title>
+      <image:caption>21 technical events across 7 banners — SIH solo conclave, Code Aarambh 9.0, Code Gyan 4.0, Gateway to GATE, Gemini Builders summits and Hacktoberfest Prayagraj.</image:caption>
     </image:image>
   </url>
 
