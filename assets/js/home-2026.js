@@ -233,24 +233,26 @@
   /* ----------------------------------------------------------------------
      Project filters
      ---------------------------------------------------------------------- */
-  var filters = $$('.filters .filter');
+  var filters = $$('.filters .filter[data-filter]');
   var projects = $$('.catalogue .proj');
 
-  filters.forEach(function (btn) {
-    btn.setAttribute('aria-pressed', btn.classList.contains('is-active') ? 'true' : 'false');
-    btn.addEventListener('click', function () {
-      var key = btn.getAttribute('data-filter');
-      filters.forEach(function (b) {
-        var on = b === btn;
-        b.classList.toggle('is-active', on);
-        b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      projects.forEach(function (p) {
-        var show = key === 'all' || p.getAttribute('data-cat') === key;
-        p.classList.toggle('is-hidden', !show);
+  if (filters.length && projects.length) {
+    filters.forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.classList.contains('is-active') ? 'true' : 'false');
+      btn.addEventListener('click', function () {
+        var key = btn.getAttribute('data-filter');
+        filters.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        projects.forEach(function (p) {
+          var show = key === 'all' || p.getAttribute('data-cat') === key;
+          p.classList.toggle('is-hidden', !show);
+        });
       });
     });
-  });
+  }
 
   /* ----------------------------------------------------------------------
      Journey tabs
